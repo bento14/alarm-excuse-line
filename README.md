@@ -10,18 +10,20 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-I rang at 7, you mumbled 'five more minutes' without opening your eyes, so I honored it as a legally binding snooze.
+You went to bed at 6:58 a.m. and set me for 7 — I'm an alarm clock, not a defibrillator with a snooze button.
 ```
 
-One line, 116 characters. `main.py` writes exactly that line to
+One line, 109 characters. `main.py` writes exactly that line to
 `/output/entry.txt` — no trailing newline, no second line — after
 checking it against the competition's own gate (UTF-8 text of 1–200
 characters, not only whitespace).
 
-## Why this line
+## Why this line (v2)
 
-Everyone has negotiated with an alarm clock half-asleep and remembered
-none of it. The clock did its job, got a mumbled counter-offer, and
-honoured it like a treaty. "Without opening your eyes" is the scene;
-"legally binding snooze" is the twist — the smallest agreement in the
-world, enforced with total sincerity.
+The v1 line treated a half-asleep mumble as a legally binding snooze;
+it slid down the blind rounds, so v2 changes premise entirely. This
+excuse is arithmetic: bed at 6:58, alarm at 7, and the owner expects
+two minutes to count as sleep. The clock refuses on professional
+grounds — bringing someone back from that is not waking, it is
+resuscitation, and it does not come with paddles. The candidate list
+and the sliced head-to-head gate against v1 are in `CANDIDATES.md`.
