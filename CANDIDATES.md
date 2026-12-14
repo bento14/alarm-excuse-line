@@ -1,48 +1,65 @@
-# Candidates — alarm clock excuse (copywriter 25 + eval-frameworks sliced gate)
+# Candidates v2 — alarm clock excuse (copywriter 25 + eval-frameworks sliced gate)
+
+v1 (r1 2382/4503 -> r2 4653/6351): "I rang at 7, you mumbled 'five more
+minutes' without opening your eyes, so I honored it as a legally binding
+snooze." Diagnosis: twist is abstract/legal, premise (sleep-negotiation)
+is a crowded one, punch arrives diluted over 116 chars. v2 needs: absurd
+specific scene in the first half, twist as the final words, concrete
+clock detail, shorter.
 
 Judge criteria in order: 1) one-line English excuse in clock's own voice
 2) funnier on first read 3) sharper twist 4) concrete clock detail
-(snooze, batteries, 7 A.M., thrown) 5) witty, quotable, original.
-Gate: /output/entry.txt UTF-8, 1-200 chars, not only whitespace.
-Brief examples avoided as copied-prompt risk; detail used, phrases not copied.
+5) witty, quotable, original. Gate: entry.txt UTF-8, 1-200 chars.
 
-## 25 candidates
-1. I did ring at 7 — you slapped snooze so hard my minute hand filed for workers' comp.
-2. Sorry, I saw your calendar and decided one of us should show mercy.
-3. I was going to scream at 6:30, but you looked so peaceful drooling on the pillow I unionized with the blanket.
-4. My battery died nobly after watching you hit snooze nine times yesterday — I knew how this ended.
-5. I rang in your dream; you told dream-me five more minutes, so I honored the contract.
-6. You set me for 7, then whispered 'don't let me oversleep' like I control your legs.
-7. I tried, but your phone's 14 alarms already formed a support group and voted to let you suffer.
-8. After yesterday's throw, I'm still face-down under the dresser — consider this my resignation beep.
-9. I saw the 3 a.m. snack run and quietly moved your wake-up to 'whenever your choices allow.'
-10. Sorry, I hit snooze on myself. Turns out the button works both ways.
-11. I would've rung, but you unplugged me to charge the phone that also didn't wake you.
-12. At 7 I cleared my throat, saw your boss's name on your calendar, and chose violence: silence.
-13. You keep calling me 'evil' at dawn — I just took the day off to explore the brand.
-14. I rang exactly on time in a timezone where you're a morning person.
-15. My hands were at 7 and 12, but emotionally I was still at 'five more minutes.'
-16. I was buffering. Even clocks need a second when your life is this scheduled.
-17. You told me 'wake me at 7, no excuses' — I panicked and became the excuse.
-18. I watched you sleep through a thunderstorm, a car alarm, and your own snoring; I know my weight class.
-19. Sorry, Daylight Saving took my hour and I spent yours looking for it.
-20. I set an alarm for myself to wake you, then snoozed it. We're not so different.
-21. At 6:59 I remembered you pay me in dust and outlet lint, so I staged a silent protest.
-22. I did beep — into the pillow you threw over me at 2 a.m. like a tiny hostage.
-23. Your cat sat on my snooze button and stared at me until I understood the new management.
-24. I was ready at 7, but you looked like a phone at 2% and I refuse to be the reason you shut down.
-25. I rang, you negotiated, we settled out of court for 7:47 and mutual silence.
+## 25 new candidates
+1. You went to bed at 6:58 a.m. and set me for 7 — I'm an alarm clock, not a defibrillator with a snooze button.
+2. You set me for 7, then nine phone alarms behind my back — I took the hint and retired as furniture.
+3. I rang at 7; you looked me in the face and shut me in the sock drawer. That's not snooze, that's kidnapping.
+4. I saw your January gym bag still packed by the door and knew 7 a.m. was a lie we were both telling.
+5. My batteries died at 6:59, which is still more commitment than you've shown any morning this year.
+6. You've hit snooze on me 400 times; even an alarm clock has to respect itself eventually.
+7. You went to bed at 6:58 a.m. and set me for 7. Two minutes isn't sleep, it's a blink with paperwork.
+8. Sorry, I checked your calendar: 'quick sync' with your boss. I chose mercy.
+9. I rang at 7, you rolled over like a rotisserie chicken, and I took that as a firm no.
+10. After yesterday's throw I woke up under the bed facing the wall. Consider us even.
+11. You set me for 7 on a Sunday. Even my snooze button laughed.
+12. I was going to ring, but you were asleep in yesterday's clothes holding a burrito. I don't interrupt a downfall.
+13. My minute hand reached 12, saw your face, and quietly walked back.
+14. You keep calling 7 a.m. 'early' like I invented mornings out of spite.
+15. I did beep — once, politely, into the pillow you'd already sentenced me to.
+16. At 6:59 I remembered you pay me in dust and outlet lint, so I clocked out.
+17. You unplugged me to charge the phone that also failed you. We had a meeting about you.
+18. I rang in the timezone where you're a disciplined morning person. You don't live there.
+19. Sorry, your cat now sits on my snooze button like she pays rent. I don't argue with management.
+20. I saw the 3 a.m. snack run. Whatever 7 a.m. was going to be, it wasn't happening.
+21. You set three alarms and slept through two phones; I refused to be the third disappointment.
+22. My second hand filed a complaint: it does all the work, I take all the blame.
+23. I was ready at 7, but you looked like a phone at 2% and I won't be the reason you shut down.
+24. You whispered 'just five more minutes' to the snooze button, not me. I don't take orders from middle management.
+25. I rang at 7 sharp. You negotiated me down to 'whenever' and I lost the will to appeal.
 
 ## Sliced gate (eval-frameworks: slice, never aggregate-only)
-Shortlist: 5 (dream contract), 8 (face-down dresser), 10 (button both
-ways), 22 (pillow hostage), 23 (cat management), 25 (settled 7:47).
-- Funny first read: 23 and 5 lead; 10 is clean but familiar.
-- Twist: 5's contract / 25's settlement sharpest; 23's management visual.
-- Clock detail: 23 (snooze button, 6:59) and 8 (thrown, dresser) densest;
-  5 needs ring/snooze added to score here.
-- Quotable/original: dream-negotiation (5) freshest premise; cat-sitting
-  and self-snooze are well-worn.
-Fix for 5 (5-pass edit: structure, cut 25%, clarity, voice, power):
-add the ring, the unopened eyes, and name the twist 'legally binding
-snooze' — concrete detail without losing the original premise.
-Winner beats 23 on twist+originality, ties on first-read, close on detail.
+Shortlist: 1 (6:58 defibrillator), 2 (retired as furniture),
+3 (sock-drawer kidnapping), 4 (gym-bag lie), 5 (batteries commitment).
+- C1 voice/excuse: all pass; 1 and 3 clearest refusal, 4 most implied.
+- C2 funny first read: 1 leads — 6:58 vs 7 is instantly absurd before
+  the twist even lands; 3's drawer visual second; 2 needs the phone-
+  alarm setup to pay off.
+- C3 twist: 1's final-word defibrillator sharpest and least expected;
+  2's furniture and 3's kidnapping strong but familiar shapes.
+- C4 clock detail: 1 (set me for 7, snooze button), 3 (rang, snooze),
+  5 (batteries, 6:59) densest; 4 only has 7 a.m.
+- C5 quotable/original: 1 freshest premise (two-minute sleep as a
+  medical emergency); phone-alarm betrayal (2) and gym bag (4) are
+  crowded premises in a 6,351-entry field.
+Winner: 1. It beats v1 on every slice: funnier first read (absurd
+specific times vs a mumble), sharper twist (defibrillator as final
+image vs abstract 'legally binding'), equal-or-better detail (6:58,
+set for 7, snooze button vs rang at 7), more original and quotable.
+
+## 5-pass edit (copywriter)
+Structure: scene -> refusal. Cuts: dropped 'so I stayed silent' (the
+refusal is implied by the excuse) and 'miracle worker' (generic).
+Clarity: times carry the joke with no explanation. Voice: read aloud,
+pause at the dash. Power: final noun upgraded miracle -> defibrillator,
+plus 'with a snooze button' to land criterion 4 in the twist itself.
